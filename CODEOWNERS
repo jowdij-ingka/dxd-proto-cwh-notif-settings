@@ -1,0 +1,6 @@
+# Platform review is required for deployment, container, and ownership configuration.
+/.github/ @ingka-group-digital/dxd-playground-platform
+/Dockerfile @ingka-group-digital/dxd-playground-platform
+/.dockerignore @ingka-group-digital/dxd-playground-platform
+/dxd.yaml @ingka-group-digital/dxd-playground-platform
+/CODEOWNERS @ingka-group-digital/dxd-playground-platform

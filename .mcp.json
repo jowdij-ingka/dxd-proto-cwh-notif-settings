@@ -1,0 +1,33 @@
+{
+	"mcpServers": {
+		"playwright": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"--yes",
+				"@playwright/mcp@latest"
+			],
+			"tools": [
+				"*"
+			]
+		},
+		"skapa": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"--yes",
+				"@ingka/skapa-design-system-mcp@latest"
+			],
+			"tools": [
+				"*"
+			]
+		},
+		"placera": {
+			"type": "http",
+			"url": "https://mcp.placera.ingka.com/mcp",
+			"tools": [
+				"*"
+			]
+		}
+	}
+}

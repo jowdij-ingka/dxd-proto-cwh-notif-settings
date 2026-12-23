@@ -1,0 +1,20 @@
+name: Deploy prototype
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, synchronize, reopened, closed]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    # The template repo itself is not a prototype and must never deploy.
+    if: startsWith(github.repository, 'ingka-group-digital/dxd-proto-')
+    uses: ingka-group-digital/dxd-playground-platform/.github/workflows/deploy.yml@d9c4e3239f3137e8fb04bd2c5d888a46e8e4bc33 # v1.1.0
+    with:
+      node-version: '24'
+    permissions:
+      contents: read
+      id-token: write
+      pull-requests: write

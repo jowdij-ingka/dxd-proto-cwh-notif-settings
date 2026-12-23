@@ -1,0 +1,9 @@
+title: "Your prototype title"
+description: ""
+owner: ""
+tags: []
+access: internal
+allowedUsers: []
+build:
+  command: npm run build
+  output: dist

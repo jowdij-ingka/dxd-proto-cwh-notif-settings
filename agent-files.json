@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "managedFiles": [
+    "agent-files.json",
+    ".gitignore",
+    ".dockerignore",
+    "Dockerfile",
+    "SECURITY.md",
+    "CODEOWNERS",
+    ".github/dependabot.yml",
+    ".github/workflows/deploy.yml",
+    ".github/copilot-instructions.md",
+    ".github/skills/setup/SKILL.md",
+    ".github/skills/security-guardrails/SKILL.md",
+    ".mcp.json",
+    ".vscode/mcp.json",
+    "scripts/manifest.mjs",
+    "scripts/setup.mjs",
+    "scripts/doctor.mjs",
+    "scripts/agent-update.mjs"
+  ]
+}
